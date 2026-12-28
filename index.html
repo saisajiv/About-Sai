@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>About Sai — Saisajiv</title>
+<meta name="description" content="Sai (Saisajiv) builds apps, games and websites. Class 7B, Singapore. Home Hub, PianoDOCO, Sai TV Launcher and more.">
+<meta name="theme-color" content="#000000">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icon-192.png">
+<meta property="og:title" content="About Sai — Saisajiv">
+<meta property="og:description" content="I build apps, games and websites. 15+ apps, 328+ Home Hub features, 45 PianoDOCO songs.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://saisajiv.github.io/About-Sai/">
+<meta property="og:image" content="https://saisajiv.github.io/About-Sai/logo.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="About Sai — Saisajiv">
+<meta name="twitter:description" content="I build apps, games and websites.">
+<meta name="twitter:image" content="https://saisajiv.github.io/About-Sai/logo.png">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--accent:#a855f7;--accent2:#ec4899;--accent3:#22d3ee;--text:#fff;--muted:rgba(255,255,255,.72);--border:rgba(255,255,255,.22)}
+body[data-theme="blue"]{--accent:#38bdf8;--accent2:#818cf8;--accent3:#34d399}
+body[data-theme="green"]{--accent:#34d399;--accent2:#a3e635;--accent3:#22d3ee}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#000;color:var(--text);overflow-x:hidden;min-height:100vh}
+.aurora{position:fixed;inset:0;z-index:-1;overflow:hidden;background:#000}
+.aurora i{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55;animation:drift 14s ease-in-out infinite alternate}
+.aurora i:nth-child(1){width:55vw;height:55vw;background:var(--accent);top:-18vw;left:-12vw}
+.aurora i:nth-child(2){width:45vw;height:45vw;background:var(--accent2);top:32vh;right:-16vw;animation-delay:-4s;opacity:.38}
+.aurora i:nth-child(3){width:40vw;height:40vw;background:var(--accent3);bottom:-16vw;left:18vw;animation-delay:-8s;opacity:.32}
+@keyframes drift{from{transform:translate(0,0) scale(1)}to{transform:translate(4vw,3vh) scale(1.12)}}
+.wrap{max-width:1080px;margin:0 auto;padding:max(22px,env(safe-area-inset-top)) 18px 56px}
+.glass{background:linear-gradient(145deg,rgba(255,255,255,.14),rgba(255,255,255,.045));border:1px solid var(--border);border-radius:28px;backdrop-filter:blur(24px) saturate(1.8);-webkit-backdrop-filter:blur(24px) saturate(1.8);box-shadow:0 24px 60px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.35)}
+nav{display:flex;align-items:center;gap:12px;padding:12px 16px;position:sticky;top:12px;z-index:20;border-radius:999px}
+.logo{font-weight:900;font-size:20px}.logo b{color:var(--accent)}
+nav .sp{flex:1}
+nav a{color:var(--muted);text-decoration:none;font-weight:700;font-size:14px;padding:8px 10px;border-radius:999px}
+nav a:hover{color:#fff;background:rgba(255,255,255,.1)}
+.themes{display:flex;gap:7px}
+.themes button{width:26px;height:26px;border-radius:50%;border:2px solid rgba(255,255,255,.45);cursor:pointer}
+.themes button[data-t="purple"]{background:linear-gradient(135deg,#a855f7,#ec4899)}
+.themes button[data-t="blue"]{background:linear-gradient(135deg,#38bdf8,#818cf8)}
+.themes button[data-t="green"]{background:linear-gradient(135deg,#34d399,#a3e635)}
+.hero{text-align:center;padding:54px 24px 42px;margin-top:22px;position:relative;overflow:hidden}
+.avatar{width:118px;height:118px;margin:0 auto 20px;border-radius:34px;display:grid;place-items:center;font-size:62px;font-weight:950;background:linear-gradient(145deg,var(--accent),var(--accent2));border:1px solid rgba(255,255,255,.55);box-shadow:0 20px 50px rgba(168,85,247,.5),inset 0 2px 0 rgba(255,255,255,.65);transform:rotate(-3deg)}
+h1{font-size:clamp(44px,9vw,82px);line-height:.98;letter-spacing:-.045em}
+h1 .grad{background:linear-gradient(90deg,#fff,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.tag{font-size:clamp(18px,3.4vw,26px);font-weight:750;margin-top:14px}
+.sub{color:var(--muted);margin-top:10px;font-size:16px;line-height:1.55}
+.pills{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;margin-top:20px}
+.pill{padding:8px 13px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid var(--border);font-weight:750;font-size:14px}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-flex;padding:14px 22px;border-radius:999px;text-decoration:none;font-weight:900;color:#fff;background:linear-gradient(135deg,var(--accent),var(--accent2));border:1px solid rgba(255,255,255,.35);transition:transform .18s}
+.btn.ghost{background:rgba(255,255,255,.1)}
+.btn:hover{transform:translateY(-2px) scale(1.02)}
+section{margin-top:26px;padding:30px 24px}
+h2{font-size:clamp(27px,5vw,40px);letter-spacing:-.03em;margin-bottom:8px}
+.lead{color:var(--muted);line-height:1.6;margin-bottom:20px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.stat{text-align:center;padding:22px 10px;border-radius:22px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16)}
+.stat b{display:block;font-size:clamp(27px,5vw,42px);background:linear-gradient(90deg,#fff,var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{color:var(--muted);font-size:13px;font-weight:750}
+.apps{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+.app{display:block;text-decoration:none;color:#fff;padding:18px;border-radius:24px;background:linear-gradient(150deg,rgba(255,255,255,.13),rgba(255,255,255,.04));border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(18px) saturate(1.6);transition:transform .2s,border-color .2s;will-change:transform}
+.app .ic{width:54px;height:54px;border-radius:17px;display:grid;place-items:center;font-size:27px;margin-bottom:13px;background:linear-gradient(145deg,var(--c1,#a855f7),var(--c2,#ec4899));box-shadow:inset 0 1px 0 rgba(255,255,255,.55)}
+.app h3{font-size:18px}.app p{color:var(--muted);font-size:13.5px;line-height:1.45;margin-top:5px}
+.app .open{margin-top:12px;font-size:13px;font-weight:900;color:var(--accent3)}
+.love{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
+.love .card{padding:20px;border-radius:24px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16)}
+.love .em{font-size:34px}.love h3{margin:10px 0 6px}.love p{color:var(--muted);font-size:14px;line-height:1.55}
+.copy{margin-top:12px;border:1px solid var(--border);background:rgba(255,255,255,.1);color:#fff;padding:9px 13px;border-radius:999px;font-weight:850;cursor:pointer}
+.timeline{position:relative;margin-left:8px;padding-left:26px}
+.timeline:before{content:"";position:absolute;left:6px;top:8px;bottom:8px;width:3px;border-radius:99px;background:linear-gradient(var(--accent),var(--accent2),var(--accent3))}
+.tl{position:relative;padding:13px 0}
+.tl:before{content:"";position:absolute;left:-26px;top:19px;width:15px;height:15px;border-radius:50%;background:#fff;border:4px solid var(--accent)}
+.tl b{font-size:17px}.tl span{color:var(--accent3);font-weight:850;font-size:13px;margin-left:8px}
+.tl p{color:var(--muted);line-height:1.55;margin-top:4px;font-size:14.5px}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+footer{text-align:center;color:var(--muted);padding:34px 10px 0;line-height:1.7}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,80px);background:rgba(20,16,32,.9);border:1px solid var(--border);padding:13px 18px;border-radius:999px;font-weight:850;z-index:50;transition:transform .3s}
+.toast.show{transform:translate(-50%,0)}
+@media(max-width:640px){.stats{grid-template-columns:repeat(2,1fr)}nav a.hide{display:none}section{padding:24px 17px}.hero{padding:40px 18px 34px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body data-theme="purple">
+<div class="aurora"><i></i><i></i><i></i></div>
+<div class="wrap">
+<nav class="glass">
+  <div class="logo">Sai<b>.</b></div><div class="sp"></div>
+  <a class="hide" href="#apps">Apps</a><a class="hide" href="#love">I love</a><a href="#links">Links</a>
+  <div class="themes" aria-label="Theme">
+    <button data-t="purple" aria-label="Purple theme"></button>
+    <button data-t="blue" aria-label="Blue theme"></button>
+    <button data-t="green" aria-label="Green theme"></button>
+  </div>
+</nav>
+<header class="hero glass reveal">
+  <div class="avatar">S</div>
+  <h1>Hi, I'm <span class="grad">Sai</span></h1>
+  <p class="tag">I build apps, games and websites 🚀</p>
+  <p class="sub">Saisajiv · Class 7B · Singapore<br>Maker of Home Hub, PianoDOCO, Sai TV Launcher and lots more.</p>
+  <div class="pills"><span class="pill">💻 Web apps</span><span class="pill">🎮 Games</span><span class="pill">♟️ Chess puzzles</span><span class="pill">🎨 Icons &amp; wallpapers</span></div>
+  <div class="btns"><a class="btn" href="#apps">▶ My Apps</a><a class="btn ghost" href="https://github.com/saisajiv" target="_blank" rel="noopener">GitHub ↗</a></div>
+</header>
+<section class="glass reveal">
+  <h2>Sai in numbers</h2><p class="lead">Built one idea at a time — then stacked more features on top.</p>
+  <div class="stats">
+    <div class="stat"><b data-count="15" data-suffix="+">0</b><span>apps &amp; sites</span></div>
+    <div class="stat"><b data-count="328" data-suffix="+">0</b><span>Home Hub features</span></div>
+    <div class="stat"><b data-count="45">0</b><span>PianoDOCO songs</span></div>
+    <div class="stat"><b data-count="1236">0</b><span>Lichess puzzle rating</span></div>
+  </div>
+</section>
+<section class="glass reveal" id="apps">
+  <h2>My Apps</h2><p class="lead">Tap any app to open it live. All made by me, all free.</p>
+  <div class="apps" id="appGrid"></div>
+</section>
+<section class="glass reveal" id="love">
+  <h2>What I love</h2><p class="lead">Building things, playing things, and making them look cool.</p>
+  <div class="love">
+    <div class="card"><div class="em">🕹️</div><h3>Roblox game dev</h3><p>Building custom Roblox games and mechanics. My player ID is <b>SSgamer340</b>.</p><button class="copy" id="copyRoblox">Copy Roblox ID</button></div>
+    <div class="card"><div class="em">♟️</div><h3>Chess</h3><p>I play on Lichess as <b>Saisajiv</b>. Puzzles are my strongest thing — rating 1236.</p></div>
+    <div class="card"><div class="em">🎮</div><h3>Nintendo Switch 2</h3><p>Free demos, new games, and finding the best legit free-to-play picks.</p></div>
+    <div class="card"><div class="em">🎧</div><h3>iPod Shuffle</h3><p>Story audios and songs on my Shuffle — numbered packs, ready to sync.</p></div>
+    <div class="card"><div class="em">🖼️</div><h3>Wallpapers &amp; icons</h3><p>Black, purple and Liquid Glass. Dark icons for everything, always.</p></div>
+    <div class="card"><div class="em">📺</div><h3>TV &amp; home tech</h3><p>Launchers, remotes and home control — controlling everything from one screen.</p></div>
+  </div>
+</section>
+<section class="glass reveal">
+  <h2>Build highlights</h2><p class="lead">Some favourite things I've shipped.</p>
+  <div class="timeline">
+    <div class="tl"><b>Home Hub</b><span>328+ features</span><p>My personal dashboard — app grids, Dock Store with 214 apps, radio, profiles and themes.</p></div>
+    <div class="tl"><b>PianoDOCO</b><span>45 songs</span><p>A free piano course with a playable piano, levels, recording and progress tracking.</p></div>
+    <div class="tl"><b>Sai TV Launcher</b><span>Android TV style</span><p>Liquid Glass TV home screen with a store, custom keyboard, icon themes and a first-time tutorial.</p></div>
+    <div class="tl"><b>Grand Theft Sai 3D</b><span>Real 3D</span><p>A 3D city driving game in the browser — police chases, ramps, turbo and three cities.</p></div>
+    <div class="tl"><b>Pixel Boy — Star Dash</b><span>Scratch</span><p>My Scratch menu turned into a full game: collect 15 stars, dodge the green mantis chasers.</p></div>
+    <div class="tl"><b>Sai-Mail &amp; Mail launcher</b><span>13 providers</span><p>An Apple Mail-style app for iCloud, plus a launcher for Gmail, Outlook and every other mail.</p></div>
+    <div class="tl"><b>Home Hub TV APK</b><span>Android TV app</span><p>Home Hub as a real TV app with remote D-pad navigation.</p></div>
+  </div>
+</section>
+<section class="glass reveal" id="links">
+  <h2>Find me</h2><p class="lead">My public pages — come and see what I'm building.</p>
+  <div class="links">
+    <a class="app tilt" href="https://github.com/saisajiv" target="_blank" rel="noopener"><div class="ic" style="--c1:#374151;--c2:#a855f7">🐙</div><h3>GitHub</h3><p>github.com/saisajiv — all my apps and code.</p><div class="open">Open ↗</div></a>
+    <a class="app tilt" href="https://lichess.org/@/Saisajiv" target="_blank" rel="noopener"><div class="ic" style="--c1:#111827;--c2:#f59e0b">♟️</div><h3>Lichess</h3><p>Saisajiv — puzzle rating 1236.</p><div class="open">Open ↗</div></a>
+    <a class="app tilt" href="https://saisajiv.github.io/SaiCard/" target="_blank" rel="noopener"><div class="ic" style="--c1:#2563eb;--c2:#22d3ee">🪪</div><h3>SaiCard</h3><p>My digital card with all my app icons.</p><div class="open">Open ↗</div></a>
+    <div class="app tilt"><div class="ic" style="--c1:#dc2626;--c2:#111827">🕹️</div><h3>Roblox</h3><p>Player ID: <b>SSgamer340</b></p><button class="copy" id="copyRoblox2">Copy ID</button></div>
+  </div>
+</section>
+<footer>Made by Sai 💜<br>Class 7B · Singapore · Building the next thing…</footer>
+</div>
+<div class="toast" id="toast">Copied!</div>
+<script>
+const APPS=[
+["Home Hub","🏠","My dashboard — 328+ features, Dock Store, radio.","HomeHub","#7c3aed","#ec4899"],
+["PianoDOCO","🎹","Free piano course, 45 songs and levels.","PianoDOCO","#111827","#7c3aed"],
+["RadioWave","📻","30,000+ radio stations, favourites, sleep timer.","RadioWave","#0891b2","#22d3ee"],
+["BeatMaker","🥁","Drum machine — 16-step sequencer and presets.","BeatMaker","#db2777","#f59e0b"],
+["Sai TV Launcher","📺","Android TV-style Liquid Glass home screen.","Sai-TV-Launcher","#6d28d9","#2563eb"],
+["Sai-Mail","✉️","Apple Mail-style app for iCloud Mail.","Sai-Mail","#2563eb","#06b6d4"],
+["Mail Launcher","📬","Gmail, Outlook, iCloud + 10 more, with profiles.","Sai-Gmail","#7c3aed","#111827"],
+["SaiCams","📷","View home cameras + Bravia TV remote.","SaiCams","#0f766e","#22d3ee"],
+["Blob Jump","🟢","Bouncy slime platform game. Beat my height!","BlobJump","#16a34a","#a3e635"],
+["SaiApps","🧰","20 mini-apps in one — games, tools, piano, snake.","SaiApps","#9333ea","#db2777"],
+["Grand Theft Sai 3D","🚗","3D city driving, police chases, turbo, ramps.","GrandTheftSai3D","#dc2626","#7c2d12"],
+["SaiCard","🪪","My digital About Me card with QR code.","SaiCard","#2563eb","#7c3aed"],
+["Pixelation","🎨","Pixel art editor I made myself.","Pixelation","#ec4899","#8b5cf6"],
+["MathRush","➗","Fast maths game — how quick are you?","MathRush","#f59e0b","#dc2626"],
+["FlightFinder","✈️","Look up flights by code with a live map.","FlightFinder","#0284c7","#38bdf8"],
+["PadControl","🎮","Use a tablet as a Wi-Fi game controller.","PadControl","#4f46e5","#06b6d4"]
+];
+const grid=document.getElementById("appGrid");
+APPS.forEach(function(a){
+  const el=document.createElement("a");el.className="app tilt";
+  el.href="https://saisajiv.github.io/"+a[3]+"/";el.target="_blank";el.rel="noopener";
+  el.innerHTML='<div class="ic" style="--c1:'+a[4]+';--c2:'+a[5]+'">'+a[1]+'</div><h3>'+a[0]+'</h3><p>'+a[2]+'</p><div class="open">Open app ↗</div>';
+  grid.appendChild(el);
+});
+const toast=document.getElementById("toast");let toastT;
+function showToast(msg){toast.textContent=msg;toast.classList.add("show");clearTimeout(toastT);toastT=setTimeout(function(){toast.classList.remove("show")},2200)}
+function copyId(){
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText("SSgamer340").then(function(){showToast("Roblox ID copied: SSgamer340 🎮")},function(){showToast("Roblox ID: SSgamer340")});
+  }else showToast("Roblox ID: SSgamer340");
+}
+document.getElementById("copyRoblox").addEventListener("click",copyId);
+document.getElementById("copyRoblox2").addEventListener("click",copyId);
+document.querySelectorAll(".themes button").forEach(function(b){b.addEventListener("click",function(){
+  document.body.dataset.theme=b.dataset.t;try{localStorage.setItem("aboutSai.theme",b.dataset.t)}catch(e){}
+  showToast(b.dataset.t.charAt(0).toUpperCase()+b.dataset.t.slice(1)+" theme 💜");
+})});
+try{const saved=localStorage.getItem("aboutSai.theme");if(saved)document.body.dataset.theme=saved;}catch(e){}
+const io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll(".reveal").forEach(function(el){io.observe(el)});
+const cio=new IntersectionObserver(function(es){es.forEach(function(e){
+  if(!e.isIntersecting)return;cio.unobserve(e.target);
+  const end=+e.target.dataset.count,suf=e.target.dataset.suffix||"",t0=performance.now();
+  (function tick(t){const p=Math.min(1,(t-t0)/1200);e.target.textContent=Math.round(end*(1-Math.pow(1-p,3)))+suf;if(p<1)requestAnimationFrame(tick)})(t0);
+})},{threshold:.5});
+document.querySelectorAll("[data-count]").forEach(function(el){cio.observe(el)});
+if(matchMedia("(hover:hover)").matches){
+  document.querySelectorAll(".tilt").forEach(function(card){
+    card.addEventListener("pointermove",function(e){
+      const r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+      card.style.transform="perspective(700px) rotateX("+(-y*7)+"deg) rotateY("+(x*7)+"deg) translateY(-3px)";
+    });
+    card.addEventListener("pointerleave",function(){card.style.transform=""});
+  });
+}
+</script>
+</body>
+</html>
